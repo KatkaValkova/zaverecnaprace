@@ -1,0 +1,108 @@
+module.exports = {
+  content: [
+    "./src/**/*.{html,js,ts,jsx,tsx}",
+    "app/**/*.{ts,tsx}",
+    "components/**/*.{ts,tsx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        "bezova-dark2-k": "var(--bezova-dark2-k)",
+        "bezova-light-k": "var(--bezova-light-k)",
+        "bezova-midle-k": "var(--bezova-midle-k)",
+        "bezova-midle2-k": "var(--bezova-midle2-k)",
+        "bezova-midle3-k": "var(--bezova-midle3-k)",
+        "black-k": "var(--black-k)",
+        "default-rtm": "var(--default-rtm)",
+        "gray-01": "var(--gray-01)",
+        "gray-midle-k": "var(--gray-midle-k)",
+        grayswhite: "var(--grayswhite)",
+        "grey-dark-k": "var(--grey-dark-k)",
+        textblack: "var(--textblack)",
+        textgray: "var(--textgray)",
+        white: "var(--white)",
+        "white-k": "var(--white-k)",
+        border: "hsl(var(--border))",
+        input: "hsl(var(--input))",
+        ring: "hsl(var(--ring))",
+        background: "hsl(var(--background))",
+        foreground: "hsl(var(--foreground))",
+        primary: {
+          DEFAULT: "hsl(var(--primary))",
+          foreground: "hsl(var(--primary-foreground))",
+        },
+        secondary: {
+          DEFAULT: "hsl(var(--secondary))",
+          foreground: "hsl(var(--secondary-foreground))",
+        },
+        destructive: {
+          DEFAULT: "hsl(var(--destructive))",
+          foreground: "hsl(var(--destructive-foreground))",
+        },
+        muted: {
+          DEFAULT: "hsl(var(--muted))",
+          foreground: "hsl(var(--muted-foreground))",
+        },
+        accent: {
+          DEFAULT: "hsl(var(--accent))",
+          foreground: "hsl(var(--accent-foreground))",
+        },
+        popover: {
+          DEFAULT: "hsl(var(--popover))",
+          foreground: "hsl(var(--popover-foreground))",
+        },
+        card: {
+          DEFAULT: "hsl(var(--card))",
+          foreground: "hsl(var(--card-foreground))",
+        },
+      },
+      fontFamily: {
+        "body-text": "var(--body-text-font-family)",
+        "body-text-medium": "var(--body-text-medium-font-family)",
+        h3: "var(--h3-font-family)",
+        h5: "var(--h5-font-family)",
+        h6: "var(--h6-font-family)",
+        "inter-body-20": "var(--inter-body-20-font-family)",
+        "inter-CTA-16": "var(--inter-CTA-16-font-family)",
+        "inter-h1-57": "var(--inter-h1-57-font-family)",
+        "inter-h2-40": "var(--inter-h2-40-font-family)",
+        "inter-h3-29": "var(--inter-h3-29-font-family)",
+        "inter-menu-najet": "var(--inter-menu-najet-font-family)",
+        "inter-menu-z-klad": "var(--inter-menu-z-klad-font-family)",
+        "inter-samll-14": "var(--inter-samll-14-font-family)",
+        "inter-sekce-16": "var(--inter-sekce-16-font-family)",
+        sans: [
+          "ui-sans-serif",
+          "system-ui",
+          "sans-serif",
+          '"Apple Color Emoji"',
+          '"Segoe UI Emoji"',
+          '"Segoe UI Symbol"',
+          '"Noto Color Emoji"',
+        ],
+      },
+      borderRadius: {
+        lg: "var(--radius)",
+        md: "calc(var(--radius) - 2px)",
+        sm: "calc(var(--radius) - 4px)",
+      },
+      keyframes: {
+        "accordion-down": {
+          from: { height: "0" },
+          to: { height: "var(--radix-accordion-content-height)" },
+        },
+        "accordion-up": {
+          from: { height: "var(--radix-accordion-content-height)" },
+          to: { height: "0" },
+        },
+      },
+      animation: {
+        "accordion-down": "accordion-down 0.2s ease-out",
+        "accordion-up": "accordion-up 0.2s ease-out",
+      },
+    },
+    container: { center: true, padding: "2rem", screens: { "2xl": "1400px" } },
+  },
+  plugins: [],
+  darkMode: ["class"],
+};
